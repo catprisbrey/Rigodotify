@@ -58,18 +58,18 @@ def remove_all_drivers_and_stretch_constraints(armature_obj):
 
 
 
-                    # if bone.name in ["DEF-spine.001"]:
-                    #     new_constraint.influence = .3 # Too stiff at 1.0, set low to .3
-                    #     another_new_constraint = bone.constraints.new('COPY_ROTATION')
-                    #     another_new_constraint.target = armature_obj
-                    #     another_new_constraint.subtarget = "tweak_spine.002"
-                    #     bone.constraints.move(2, 0) #move this spine .001 rotation to slot 0
-                    # if bone.name in ["DEF-spine.002"]:
-                    #     new_constraint.influence = .5 # Too stiff at 1.0, set low to .2
-                    #     another_new_constraint = bone.constraints.new('COPY_ROTATION')
-                    #     another_new_constraint.target = armature_obj
-                    #     another_new_constraint.subtarget = "tweak_spine.003"
-                    #     another_new_constraint.influence = 1.0
+                    if bone.name in ["DEF-spine.001"]:
+                        new_constraint.influence = .3 # Too stiff at 1.0, set low to .3
+                        another_new_constraint = bone.constraints.new('COPY_ROTATION')
+                        another_new_constraint.target = armature_obj
+                        another_new_constraint.subtarget = "tweak_spine.002"
+                        bone.constraints.move(2, 0) #move this spine .001 rotation to slot 0
+                    if bone.name in ["DEF-spine.002"]:
+                        new_constraint.influence = .5 # Too stiff at 1.0, set low to .2
+                        another_new_constraint = bone.constraints.new('COPY_ROTATION')
+                        another_new_constraint.target = armature_obj
+                        another_new_constraint.subtarget = "tweak_spine.003"
+                        another_new_constraint.influence = 1.0
 
                 # Special case: Upper Arm tweaks
                 if "upper_arm" in bone.name.lower():
