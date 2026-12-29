@@ -92,379 +92,379 @@ def create(obj):  # noqa
     bones = {}
 
     bone = arm.edit_bones.new('spine')
-    bone.head = 0.0000, 0.0457, 0.9318
-    bone.tail = 0.0000, 0.0151, 1.0546
+    bone.head = 0.0000, 0.0430, 0.9491
+    bone.tail = 0.0000, 0.0132, 1.0720
     bone.roll = 0.0000
     bone.use_connect = False
     bones['spine'] = bone.name
     bone = arm.edit_bones.new('spine.001')
-    bone.head = 0.0000, 0.0151, 1.0546
-    bone.tail = 0.0000, 0.0023, 1.1642
-    bone.roll = 0.0001
+    bone.head = 0.0000, 0.0132, 1.0720
+    bone.tail = 0.0000, 0.0024, 1.1778
+    bone.roll = 0.0000
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['spine']]
     bones['spine.001'] = bone.name
     bone = arm.edit_bones.new('thigh.L')
-    bone.head = 0.1114, 0.0518, 0.9441
-    bone.tail = 0.1114, 0.0323, 0.5347
+    bone.head = 0.0815, 0.0360, 1.0073
+    bone.tail = 0.0815, 0.0483, 0.5632
     bone.roll = 0.0000
     bone.use_connect = False
     bone.parent = arm.edit_bones[bones['spine']]
     bones['thigh.L'] = bone.name
     bone = arm.edit_bones.new('thigh.R')
-    bone.head = -0.1114, 0.0518, 0.9441
-    bone.tail = -0.1114, 0.0323, 0.5347
+    bone.head = -0.0815, 0.0360, 1.0073
+    bone.tail = -0.0815, 0.0483, 0.5632
     bone.roll = -0.0000
     bone.use_connect = False
     bone.parent = arm.edit_bones[bones['spine']]
     bones['thigh.R'] = bone.name
     bone = arm.edit_bones.new('spine.002')
-    bone.head = 0.0000, 0.0023, 1.1642
-    bone.tail = 0.0000, 0.0017, 1.2906
+    bone.head = 0.0000, 0.0024, 1.1778
+    bone.tail = 0.0000, 0.0179, 1.3109
     bone.roll = 0.0000
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['spine.001']]
     bones['spine.002'] = bone.name
     bone = arm.edit_bones.new('shin.L')
-    bone.head = 0.1114, 0.0323, 0.5347
-    bone.tail = 0.1114, 0.0765, 0.0707
+    bone.head = 0.0815, 0.0483, 0.5632
+    bone.tail = 0.0815, 0.0717, 0.0556
     bone.roll = 0.0000
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['thigh.L']]
     bones['shin.L'] = bone.name
     bone = arm.edit_bones.new('shin.R')
-    bone.head = -0.1114, 0.0323, 0.5347
-    bone.tail = -0.1114, 0.0765, 0.0707
+    bone.head = -0.0815, 0.0483, 0.5632
+    bone.tail = -0.0815, 0.0717, 0.0556
     bone.roll = -0.0000
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['thigh.R']]
     bones['shin.R'] = bone.name
     bone = arm.edit_bones.new('spine.003')
-    bone.head = 0.0000, 0.0017, 1.2906
-    bone.tail = 0.0000, 0.0406, 1.4849
+    bone.head = 0.0000, 0.0179, 1.3109
+    bone.tail = -0.0000, 0.0760, 1.4704
     bone.roll = 0.0000
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['spine.002']]
     bones['spine.003'] = bone.name
     bone = arm.edit_bones.new('foot.L')
-    bone.head = 0.1114, 0.0765, 0.0707
-    bone.tail = 0.1114, -0.0618, 0.0148
+    bone.head = 0.0815, 0.0717, 0.0556
+    bone.tail = 0.0815, -0.0334, 0.0152
     bone.roll = 0.0000
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['shin.L']]
     bones['foot.L'] = bone.name
     bone = arm.edit_bones.new('foot.R')
-    bone.head = -0.1114, 0.0765, 0.0707
-    bone.tail = -0.1114, -0.0618, 0.0148
+    bone.head = -0.0815, 0.0717, 0.0556
+    bone.tail = -0.0815, -0.0334, 0.0152
     bone.roll = -0.0000
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['shin.R']]
     bones['foot.R'] = bone.name
     bone = arm.edit_bones.new('spine.004')
-    bone.head = 0.0000, 0.0406, 1.4849
-    bone.tail = 0.0000, 0.0109, 1.5496
+    bone.head = -0.0000, 0.0760, 1.4704
+    bone.tail = -0.0000, 0.0640, 1.5336
     bone.roll = 0.0000
     bone.use_connect = False
     bone.parent = arm.edit_bones[bones['spine.003']]
     bones['spine.004'] = bone.name
     bone = arm.edit_bones.new('shoulder.L')
-    bone.head = 0.0293, -0.0160, 1.4305
-    bone.tail = 0.1372, 0.0444, 1.4304
+    bone.head = 0.0188, 0.0131, 1.4349
+    bone.tail = 0.1130, 0.0837, 1.4348
     bone.roll = 0.0005
     bone.use_connect = False
     bone.parent = arm.edit_bones[bones['spine.003']]
     bones['shoulder.L'] = bone.name
     bone = arm.edit_bones.new('shoulder.R')
-    bone.head = -0.0293, -0.0160, 1.4305
-    bone.tail = -0.1372, 0.0444, 1.4304
+    bone.head = -0.0188, 0.0131, 1.4349
+    bone.tail = -0.1130, 0.0837, 1.4348
     bone.roll = -0.0005
     bone.use_connect = False
     bone.parent = arm.edit_bones[bones['spine.003']]
     bones['shoulder.R'] = bone.name
     bone = arm.edit_bones.new('toe.L')
-    bone.head = 0.1114, -0.0618, 0.0148
-    bone.tail = 0.1114, -0.1299, 0.0148
+    bone.head = 0.0815, -0.0334, 0.0152
+    bone.tail = 0.0815, -0.1204, 0.0152
     bone.roll = 0.0000
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['foot.L']]
     bones['toe.L'] = bone.name
     bone = arm.edit_bones.new('heel.02.L')
-    bone.head = 0.0778, 0.0769, 0.0000
-    bone.tail = 0.1484, 0.0769, 0.0000
-    bone.roll = -0.0000
+    bone.head = 0.0470, 0.0791, 0.0000
+    bone.tail = 0.1196, 0.0791, 0.0000
+    bone.roll = 0.0000
     bone.use_connect = False
     bone.parent = arm.edit_bones[bones['foot.L']]
     bones['heel.02.L'] = bone.name
     bone = arm.edit_bones.new('toe.R')
-    bone.head = -0.1114, -0.0618, 0.0148
-    bone.tail = -0.1114, -0.1299, 0.0148
+    bone.head = -0.0815, -0.0334, 0.0152
+    bone.tail = -0.0815, -0.1204, 0.0152
     bone.roll = -0.0000
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['foot.R']]
     bones['toe.R'] = bone.name
     bone = arm.edit_bones.new('heel.02.R')
-    bone.head = -0.0778, 0.0769, 0.0000
-    bone.tail = -0.1484, 0.0769, 0.0000
-    bone.roll = 0.0000
+    bone.head = -0.0470, 0.0791, 0.0000
+    bone.tail = -0.1196, 0.0791, 0.0000
+    bone.roll = -0.0000
     bone.use_connect = False
     bone.parent = arm.edit_bones[bones['foot.R']]
     bones['heel.02.R'] = bone.name
     bone = arm.edit_bones.new('spine.005')
-    bone.head = 0.0000, 0.0109, 1.5496
-    bone.tail = 0.0000, 0.0071, 1.7597
+    bone.head = -0.0000, 0.0640, 1.5336
+    bone.tail = -0.0000, 0.0581, 1.7372
     bone.roll = 0.0000
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['spine.004']]
     bones['spine.005'] = bone.name
     bone = arm.edit_bones.new('upper_arm.L')
-    bone.head = 0.1516, 0.0543, 1.4181
-    bone.tail = 0.3919, 0.0588, 1.4181
+    bone.head = 0.1308, 0.0824, 1.3995
+    bone.tail = 0.3750, 0.0995, 1.3995
     bone.roll = 1.5699
     bone.use_connect = False
     bone.parent = arm.edit_bones[bones['shoulder.L']]
     bones['upper_arm.L'] = bone.name
     bone = arm.edit_bones.new('upper_arm.R')
-    bone.head = -0.1516, 0.0543, 1.4181
-    bone.tail = -0.3919, 0.0588, 1.4181
+    bone.head = -0.1308, 0.0824, 1.3995
+    bone.tail = -0.3750, 0.0995, 1.3995
     bone.roll = -1.5699
     bone.use_connect = False
     bone.parent = arm.edit_bones[bones['shoulder.R']]
     bones['upper_arm.R'] = bone.name
     bone = arm.edit_bones.new('forearm.L')
-    bone.head = 0.3919, 0.0588, 1.4181
-    bone.tail = 0.6411, 0.0516, 1.4181
-    bone.roll = 1.5708
+    bone.head = 0.3750, 0.0995, 1.3995
+    bone.tail = 0.5839, 0.0595, 1.3995
+    bone.roll = 1.6030
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['upper_arm.L']]
     bones['forearm.L'] = bone.name
     bone = arm.edit_bones.new('forearm.R')
-    bone.head = -0.3919, 0.0588, 1.4181
-    bone.tail = -0.6411, 0.0516, 1.4181
-    bone.roll = -1.5708
+    bone.head = -0.3750, 0.0995, 1.3995
+    bone.tail = -0.5839, 0.0595, 1.3995
+    bone.roll = -1.6030
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['upper_arm.R']]
     bones['forearm.R'] = bone.name
     bone = arm.edit_bones.new('hand.L')
-    bone.head = 0.6411, 0.0516, 1.4181
-    bone.tail = 0.7041, 0.0526, 1.4181
+    bone.head = 0.5839, 0.0595, 1.3995
+    bone.tail = 0.6658, 0.0459, 1.3995
     bone.roll = 1.6525
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['forearm.L']]
     bones['hand.L'] = bone.name
     bone = arm.edit_bones.new('hand.R')
-    bone.head = -0.6411, 0.0516, 1.4181
-    bone.tail = -0.7041, 0.0526, 1.4181
+    bone.head = -0.5839, 0.0595, 1.3995
+    bone.tail = -0.6658, 0.0459, 1.3995
     bone.roll = -1.6525
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['forearm.R']]
     bones['hand.R'] = bone.name
     bone = arm.edit_bones.new('f_index.01.L')
-    bone.head = 0.7299, 0.0168, 1.4139
-    bone.tail = 0.7616, 0.0176, 1.4139
-    bone.roll = 3.1416
+    bone.head = 0.6590, 0.0117, 1.3983
+    bone.tail = 0.7003, 0.0114, 1.3983
+    bone.roll = -3.1416
     bone.use_connect = False
     bone.parent = arm.edit_bones[bones['hand.L']]
     bones['f_index.01.L'] = bone.name
     bone = arm.edit_bones.new('thumb.01.L')
-    bone.head = 0.6387, 0.0216, 1.4081
-    bone.tail = 0.6672, 0.0085, 1.3908
-    bone.roll = -1.0131
+    bone.head = 0.5902, 0.0272, 1.3848
+    bone.tail = 0.6192, 0.0110, 1.3618
+    bone.roll = -0.8369
     bone.use_connect = False
     bone.parent = arm.edit_bones[bones['hand.L']]
     bones['thumb.01.L'] = bone.name
     bone = arm.edit_bones.new('f_middle.01.L')
-    bone.head = 0.7276, 0.0423, 1.4162
-    bone.tail = 0.7640, 0.0437, 1.4162
-    bone.roll = 3.1416
+    bone.head = 0.6620, 0.0359, 1.3977
+    bone.tail = 0.7036, 0.0359, 1.3977
+    bone.roll = -3.1416
     bone.use_connect = False
     bone.parent = arm.edit_bones[bones['hand.L']]
     bones['f_middle.01.L'] = bone.name
     bone = arm.edit_bones.new('f_ring.01.L')
-    bone.head = 0.7213, 0.0667, 1.4159
-    bone.tail = 0.7563, 0.0670, 1.4159
-    bone.roll = 3.1416
+    bone.head = 0.6631, 0.0579, 1.3965
+    bone.tail = 0.7047, 0.0579, 1.3965
+    bone.roll = -3.1416
     bone.use_connect = False
     bone.parent = arm.edit_bones[bones['hand.L']]
     bones['f_ring.01.L'] = bone.name
     bone = arm.edit_bones.new('f_pinky.01.L')
-    bone.head = 0.7105, 0.0867, 1.4143
-    bone.tail = 0.7413, 0.0881, 1.4143
-    bone.roll = 3.1416
+    bone.head = 0.6609, 0.0767, 1.3867
+    bone.tail = 0.6974, 0.0780, 1.3867
+    bone.roll = -3.1416
     bone.use_connect = False
     bone.parent = arm.edit_bones[bones['hand.L']]
     bones['f_pinky.01.L'] = bone.name
     bone = arm.edit_bones.new('f_index.01.R')
-    bone.head = -0.7299, 0.0168, 1.4139
-    bone.tail = -0.7616, 0.0176, 1.4139
-    bone.roll = -3.1416
+    bone.head = -0.6590, 0.0117, 1.3983
+    bone.tail = -0.7003, 0.0114, 1.3983
+    bone.roll = 3.1416
     bone.use_connect = False
     bone.parent = arm.edit_bones[bones['hand.R']]
     bones['f_index.01.R'] = bone.name
     bone = arm.edit_bones.new('thumb.01.R')
-    bone.head = -0.6387, 0.0216, 1.4081
-    bone.tail = -0.6672, 0.0085, 1.3908
-    bone.roll = 1.0131
+    bone.head = -0.5902, 0.0272, 1.3848
+    bone.tail = -0.6192, 0.0110, 1.3618
+    bone.roll = 0.8369
     bone.use_connect = False
     bone.parent = arm.edit_bones[bones['hand.R']]
     bones['thumb.01.R'] = bone.name
     bone = arm.edit_bones.new('f_middle.01.R')
-    bone.head = -0.7276, 0.0423, 1.4162
-    bone.tail = -0.7640, 0.0437, 1.4162
-    bone.roll = -3.1416
+    bone.head = -0.6620, 0.0359, 1.3977
+    bone.tail = -0.7036, 0.0359, 1.3977
+    bone.roll = 3.1416
     bone.use_connect = False
     bone.parent = arm.edit_bones[bones['hand.R']]
     bones['f_middle.01.R'] = bone.name
     bone = arm.edit_bones.new('f_ring.01.R')
-    bone.head = -0.7213, 0.0667, 1.4159
-    bone.tail = -0.7563, 0.0670, 1.4159
-    bone.roll = -3.1416
+    bone.head = -0.6631, 0.0579, 1.3965
+    bone.tail = -0.7047, 0.0579, 1.3965
+    bone.roll = 3.1416
     bone.use_connect = False
     bone.parent = arm.edit_bones[bones['hand.R']]
     bones['f_ring.01.R'] = bone.name
     bone = arm.edit_bones.new('f_pinky.01.R')
-    bone.head = -0.7105, 0.0867, 1.4143
-    bone.tail = -0.7413, 0.0881, 1.4143
-    bone.roll = -3.1416
+    bone.head = -0.6609, 0.0767, 1.3867
+    bone.tail = -0.6974, 0.0780, 1.3867
+    bone.roll = 3.1416
     bone.use_connect = False
     bone.parent = arm.edit_bones[bones['hand.R']]
     bones['f_pinky.01.R'] = bone.name
     bone = arm.edit_bones.new('f_index.02.L')
-    bone.head = 0.7616, 0.0176, 1.4139
-    bone.tail = 0.7887, 0.0184, 1.4139
-    bone.roll = 3.1416
+    bone.head = 0.7003, 0.0114, 1.3983
+    bone.tail = 0.7191, 0.0113, 1.3983
+    bone.roll = -3.1416
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['f_index.01.L']]
     bones['f_index.02.L'] = bone.name
     bone = arm.edit_bones.new('thumb.02.L')
-    bone.head = 0.6672, 0.0085, 1.3908
-    bone.tail = 0.6956, -0.0044, 1.3736
-    bone.roll = -1.0126
+    bone.head = 0.6192, 0.0110, 1.3618
+    bone.tail = 0.6417, -0.0015, 1.3440
+    bone.roll = -0.8367
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['thumb.01.L']]
     bones['thumb.02.L'] = bone.name
     bone = arm.edit_bones.new('f_middle.02.L')
-    bone.head = 0.7640, 0.0437, 1.4162
-    bone.tail = 0.7933, 0.0446, 1.4162
-    bone.roll = 3.1416
+    bone.head = 0.7036, 0.0359, 1.3977
+    bone.tail = 0.7281, 0.0359, 1.3977
+    bone.roll = -3.1416
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['f_middle.01.L']]
     bones['f_middle.02.L'] = bone.name
     bone = arm.edit_bones.new('f_ring.02.L')
-    bone.head = 0.7563, 0.0670, 1.4159
-    bone.tail = 0.7839, 0.0671, 1.4159
-    bone.roll = 3.1416
+    bone.head = 0.7047, 0.0579, 1.3965
+    bone.tail = 0.7278, 0.0579, 1.3965
+    bone.roll = -3.1416
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['f_ring.01.L']]
     bones['f_ring.02.L'] = bone.name
     bone = arm.edit_bones.new('f_pinky.02.L')
-    bone.head = 0.7413, 0.0881, 1.4143
-    bone.tail = 0.7679, 0.0894, 1.4143
-    bone.roll = 3.1416
+    bone.head = 0.6974, 0.0780, 1.3867
+    bone.tail = 0.7151, 0.0786, 1.3867
+    bone.roll = -3.1416
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['f_pinky.01.L']]
     bones['f_pinky.02.L'] = bone.name
     bone = arm.edit_bones.new('f_index.02.R')
-    bone.head = -0.7616, 0.0176, 1.4139
-    bone.tail = -0.7887, 0.0184, 1.4139
-    bone.roll = -3.1416
+    bone.head = -0.7003, 0.0114, 1.3983
+    bone.tail = -0.7191, 0.0113, 1.3983
+    bone.roll = 3.1416
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['f_index.01.R']]
     bones['f_index.02.R'] = bone.name
     bone = arm.edit_bones.new('thumb.02.R')
-    bone.head = -0.6672, 0.0085, 1.3908
-    bone.tail = -0.6956, -0.0044, 1.3736
-    bone.roll = 1.0126
+    bone.head = -0.6192, 0.0110, 1.3618
+    bone.tail = -0.6417, -0.0015, 1.3440
+    bone.roll = 0.8367
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['thumb.01.R']]
     bones['thumb.02.R'] = bone.name
     bone = arm.edit_bones.new('f_middle.02.R')
-    bone.head = -0.7640, 0.0437, 1.4162
-    bone.tail = -0.7933, 0.0446, 1.4162
-    bone.roll = -3.1416
+    bone.head = -0.7036, 0.0359, 1.3977
+    bone.tail = -0.7281, 0.0359, 1.3977
+    bone.roll = 3.1416
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['f_middle.01.R']]
     bones['f_middle.02.R'] = bone.name
     bone = arm.edit_bones.new('f_ring.02.R')
-    bone.head = -0.7563, 0.0670, 1.4159
-    bone.tail = -0.7839, 0.0671, 1.4159
-    bone.roll = -3.1416
+    bone.head = -0.7047, 0.0579, 1.3965
+    bone.tail = -0.7278, 0.0579, 1.3965
+    bone.roll = 3.1416
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['f_ring.01.R']]
     bones['f_ring.02.R'] = bone.name
     bone = arm.edit_bones.new('f_pinky.02.R')
-    bone.head = -0.7413, 0.0881, 1.4143
-    bone.tail = -0.7679, 0.0894, 1.4143
-    bone.roll = -3.1416
+    bone.head = -0.6974, 0.0780, 1.3867
+    bone.tail = -0.7151, 0.0786, 1.3867
+    bone.roll = 3.1416
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['f_pinky.01.R']]
     bones['f_pinky.02.R'] = bone.name
     bone = arm.edit_bones.new('f_index.03.L')
-    bone.head = 0.7887, 0.0184, 1.4139
-    bone.tail = 0.8122, 0.0191, 1.4139
-    bone.roll = 3.1416
+    bone.head = 0.7191, 0.0113, 1.3983
+    bone.tail = 0.7413, 0.0111, 1.3983
+    bone.roll = -3.1416
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['f_index.02.L']]
     bones['f_index.03.L'] = bone.name
     bone = arm.edit_bones.new('thumb.03.L')
-    bone.head = 0.6956, -0.0044, 1.3736
-    bone.tail = 0.7205, -0.0158, 1.3585
-    bone.roll = -1.0127
+    bone.head = 0.6417, -0.0015, 1.3440
+    bone.tail = 0.6643, -0.0141, 1.3261
+    bone.roll = -0.8366
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['thumb.02.L']]
     bones['thumb.03.L'] = bone.name
     bone = arm.edit_bones.new('f_middle.03.L')
-    bone.head = 0.7933, 0.0446, 1.4162
-    bone.tail = 0.8229, 0.0457, 1.4162
-    bone.roll = 3.1416
+    bone.head = 0.7281, 0.0359, 1.3977
+    bone.tail = 0.7510, 0.0359, 1.3977
+    bone.roll = -3.1416
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['f_middle.02.L']]
     bones['f_middle.03.L'] = bone.name
     bone = arm.edit_bones.new('f_ring.03.L')
-    bone.head = 0.7839, 0.0671, 1.4159
-    bone.tail = 0.8122, 0.0674, 1.4159
-    bone.roll = 3.1416
+    bone.head = 0.7278, 0.0579, 1.3965
+    bone.tail = 0.7444, 0.0579, 1.3965
+    bone.roll = -3.1416
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['f_ring.02.L']]
     bones['f_ring.03.L'] = bone.name
     bone = arm.edit_bones.new('f_pinky.03.L')
-    bone.head = 0.7679, 0.0894, 1.4143
-    bone.tail = 0.7888, 0.0903, 1.4143
-    bone.roll = 3.1416
+    bone.head = 0.7151, 0.0786, 1.3867
+    bone.tail = 0.7293, 0.0791, 1.3867
+    bone.roll = -3.1416
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['f_pinky.02.L']]
     bones['f_pinky.03.L'] = bone.name
     bone = arm.edit_bones.new('f_index.03.R')
-    bone.head = -0.7887, 0.0184, 1.4139
-    bone.tail = -0.8122, 0.0191, 1.4139
-    bone.roll = -3.1416
+    bone.head = -0.7191, 0.0113, 1.3983
+    bone.tail = -0.7413, 0.0111, 1.3983
+    bone.roll = 3.1416
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['f_index.02.R']]
     bones['f_index.03.R'] = bone.name
     bone = arm.edit_bones.new('thumb.03.R')
-    bone.head = -0.6956, -0.0044, 1.3736
-    bone.tail = -0.7205, -0.0158, 1.3585
-    bone.roll = 1.0127
+    bone.head = -0.6417, -0.0015, 1.3440
+    bone.tail = -0.6643, -0.0141, 1.3261
+    bone.roll = 0.8366
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['thumb.02.R']]
     bones['thumb.03.R'] = bone.name
     bone = arm.edit_bones.new('f_middle.03.R')
-    bone.head = -0.7933, 0.0446, 1.4162
-    bone.tail = -0.8229, 0.0457, 1.4162
-    bone.roll = -3.1416
+    bone.head = -0.7281, 0.0359, 1.3977
+    bone.tail = -0.7510, 0.0359, 1.3977
+    bone.roll = 3.1416
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['f_middle.02.R']]
     bones['f_middle.03.R'] = bone.name
     bone = arm.edit_bones.new('f_ring.03.R')
-    bone.head = -0.7839, 0.0671, 1.4159
-    bone.tail = -0.8122, 0.0674, 1.4159
-    bone.roll = -3.1416
+    bone.head = -0.7278, 0.0579, 1.3965
+    bone.tail = -0.7444, 0.0579, 1.3965
+    bone.roll = 3.1416
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['f_ring.02.R']]
     bones['f_ring.03.R'] = bone.name
     bone = arm.edit_bones.new('f_pinky.03.R')
-    bone.head = -0.7679, 0.0894, 1.4143
-    bone.tail = -0.7888, 0.0903, 1.4143
-    bone.roll = -3.1416
+    bone.head = -0.7151, 0.0786, 1.3867
+    bone.tail = -0.7293, 0.0791, 1.3867
+    bone.roll = 3.1416
     bone.use_connect = True
     bone.parent = arm.edit_bones[bones['f_pinky.02.R']]
     bones['f_pinky.03.R'] = bone.name
@@ -480,6 +480,18 @@ def create(obj):  # noqa
     assign_bone_collections(pbone, 'Torso')
     assign_bone_collection_refs(pbone.rigify_parameters, 'tweak', 'Torso (Tweak)')
     assign_bone_collection_refs(pbone.rigify_parameters, 'fk', 'Torso (Tweak)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['spine.001']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -488,6 +500,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Torso')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['thigh.L']]
     pbone.rigify_type = 'limbs.leg'
     pbone.lock_location = (False, False, False)
@@ -510,6 +534,18 @@ def create(obj):  # noqa
         pass
     assign_bone_collection_refs(pbone.rigify_parameters, 'fk', 'Leg.L (FK)')
     assign_bone_collection_refs(pbone.rigify_parameters, 'tweak', 'Leg.L (Tweak)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['thigh.R']]
     pbone.rigify_type = 'limbs.leg'
     pbone.lock_location = (False, False, False)
@@ -530,8 +566,20 @@ def create(obj):  # noqa
         pbone.rigify_parameters.ik_local_location = False
     except AttributeError:
         pass
-    assign_bone_collection_refs(pbone.rigify_parameters, 'fk', 'Leg.R (FK)')
-    assign_bone_collection_refs(pbone.rigify_parameters, 'tweak', 'Leg.R (Tweak)')
+    assign_bone_collection_refs(pbone.rigify_parameters, 'fk', 'Leg.L (FK)')
+    assign_bone_collection_refs(pbone.rigify_parameters, 'tweak', 'Leg.L (Tweak)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['spine.002']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -540,6 +588,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Torso')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['shin.L']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -548,6 +608,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Leg.L (IK)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['shin.R']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -556,6 +628,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Leg.R (IK)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['spine.003']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -564,6 +648,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Torso')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['foot.L']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -572,6 +668,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Leg.L (IK)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['foot.R']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -580,6 +688,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Leg.R (IK)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['spine.004']]
     pbone.rigify_type = 'spines.super_head'
     pbone.lock_location = (False, False, False)
@@ -593,6 +713,18 @@ def create(obj):  # noqa
     except AttributeError:
         pass
     assign_bone_collection_refs(pbone.rigify_parameters, 'tweak', 'Torso (Tweak)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['shoulder.L']]
     pbone.rigify_type = 'basic.super_copy'
     pbone.lock_location = (False, False, False)
@@ -609,6 +741,18 @@ def create(obj):  # noqa
         pbone.rigify_parameters.super_copy_widget_type = 'shoulder'
     except AttributeError:
         pass
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['shoulder.R']]
     pbone.rigify_type = 'basic.super_copy'
     pbone.lock_location = (False, False, False)
@@ -625,6 +769,18 @@ def create(obj):  # noqa
         pbone.rigify_parameters.super_copy_widget_type = 'shoulder'
     except AttributeError:
         pass
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['toe.L']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -633,6 +789,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Leg.L (IK)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['heel.02.L']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -641,6 +809,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Leg.L (IK)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['toe.R']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -649,6 +829,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Leg.R (IK)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['heel.02.R']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -657,6 +849,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Leg.R (IK)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['spine.005']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -665,6 +869,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Torso')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['upper_arm.L']]
     pbone.rigify_type = 'limbs.arm'
     pbone.lock_location = (False, False, False)
@@ -679,6 +895,18 @@ def create(obj):  # noqa
         pass
     assign_bone_collection_refs(pbone.rigify_parameters, 'tweak', 'Arm.L (Tweak)')
     assign_bone_collection_refs(pbone.rigify_parameters, 'fk', 'Arm.L (FK)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['upper_arm.R']]
     pbone.rigify_type = 'limbs.arm'
     pbone.lock_location = (False, False, False)
@@ -691,8 +919,20 @@ def create(obj):  # noqa
         pbone.rigify_parameters.ik_local_location = False
     except AttributeError:
         pass
-    assign_bone_collection_refs(pbone.rigify_parameters, 'tweak', 'Arm.R (Tweak)')
-    assign_bone_collection_refs(pbone.rigify_parameters, 'fk', 'Arm.R (FK)')
+    assign_bone_collection_refs(pbone.rigify_parameters, 'tweak', 'Arm.L (Tweak)')
+    assign_bone_collection_refs(pbone.rigify_parameters, 'fk', 'Arm.L (FK)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['forearm.L']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -701,6 +941,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Arm.L (IK)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['forearm.R']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -709,6 +961,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Arm.R (IK)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['hand.L']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -717,6 +981,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Arm.L (IK)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['hand.R']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -725,6 +1001,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Arm.R (IK)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_index.01.L']]
     pbone.rigify_type = 'limbs.super_finger'
     pbone.lock_location = (False, False, False)
@@ -738,6 +1026,18 @@ def create(obj):  # noqa
     except AttributeError:
         pass
     assign_bone_collection_refs(pbone.rigify_parameters, 'tweak', 'Fingers (Detail)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['thumb.01.L']]
     pbone.rigify_type = 'limbs.super_finger'
     pbone.lock_location = (False, False, False)
@@ -751,6 +1051,18 @@ def create(obj):  # noqa
     except AttributeError:
         pass
     assign_bone_collection_refs(pbone.rigify_parameters, 'tweak', 'Fingers (Detail)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_middle.01.L']]
     pbone.rigify_type = 'limbs.super_finger'
     pbone.lock_location = (False, False, False)
@@ -764,6 +1076,18 @@ def create(obj):  # noqa
     except AttributeError:
         pass
     assign_bone_collection_refs(pbone.rigify_parameters, 'tweak', 'Fingers (Detail)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_ring.01.L']]
     pbone.rigify_type = 'limbs.super_finger'
     pbone.lock_location = (False, False, False)
@@ -777,6 +1101,18 @@ def create(obj):  # noqa
     except AttributeError:
         pass
     assign_bone_collection_refs(pbone.rigify_parameters, 'tweak', 'Fingers (Detail)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_pinky.01.L']]
     pbone.rigify_type = 'limbs.super_finger'
     pbone.lock_location = (False, False, False)
@@ -790,6 +1126,18 @@ def create(obj):  # noqa
     except AttributeError:
         pass
     assign_bone_collection_refs(pbone.rigify_parameters, 'tweak', 'Fingers (Detail)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_index.01.R']]
     pbone.rigify_type = 'limbs.super_finger'
     pbone.lock_location = (False, False, False)
@@ -803,6 +1151,18 @@ def create(obj):  # noqa
     except AttributeError:
         pass
     assign_bone_collection_refs(pbone.rigify_parameters, 'tweak', 'Fingers (Detail)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['thumb.01.R']]
     pbone.rigify_type = 'limbs.super_finger'
     pbone.lock_location = (False, False, False)
@@ -816,6 +1176,18 @@ def create(obj):  # noqa
     except AttributeError:
         pass
     assign_bone_collection_refs(pbone.rigify_parameters, 'tweak', 'Fingers (Detail)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_middle.01.R']]
     pbone.rigify_type = 'limbs.super_finger'
     pbone.lock_location = (False, False, False)
@@ -829,6 +1201,18 @@ def create(obj):  # noqa
     except AttributeError:
         pass
     assign_bone_collection_refs(pbone.rigify_parameters, 'tweak', 'Fingers (Detail)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_ring.01.R']]
     pbone.rigify_type = 'limbs.super_finger'
     pbone.lock_location = (False, False, False)
@@ -842,6 +1226,18 @@ def create(obj):  # noqa
     except AttributeError:
         pass
     assign_bone_collection_refs(pbone.rigify_parameters, 'tweak', 'Fingers (Detail)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_pinky.01.R']]
     pbone.rigify_type = 'limbs.super_finger'
     pbone.lock_location = (False, False, False)
@@ -855,6 +1251,18 @@ def create(obj):  # noqa
     except AttributeError:
         pass
     assign_bone_collection_refs(pbone.rigify_parameters, 'tweak', 'Fingers (Detail)')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_index.02.L']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -863,6 +1271,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Fingers')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['thumb.02.L']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -871,6 +1291,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Fingers')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_middle.02.L']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -879,6 +1311,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Fingers')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_ring.02.L']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -887,6 +1331,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Fingers')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_pinky.02.L']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -895,6 +1351,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Fingers')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_index.02.R']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -903,6 +1371,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Fingers')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['thumb.02.R']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -911,6 +1391,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Fingers')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_middle.02.R']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -919,6 +1411,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Fingers')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_ring.02.R']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -927,6 +1431,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Fingers')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_pinky.02.R']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -935,6 +1451,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Fingers')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_index.03.L']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -943,6 +1471,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Fingers')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['thumb.03.L']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -951,6 +1491,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Fingers')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_middle.03.L']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -959,6 +1511,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Fingers')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_ring.03.L']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -967,6 +1531,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Fingers')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_pinky.03.L']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -975,6 +1551,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Fingers')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_index.03.R']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -983,6 +1571,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Fingers')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['thumb.03.R']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -991,6 +1591,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Fingers')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_middle.03.R']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -999,6 +1611,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Fingers')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_ring.03.R']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -1007,6 +1631,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Fingers')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
     pbone = obj.pose.bones[bones['f_pinky.03.R']]
     pbone.rigify_type = ''
     pbone.lock_location = (False, False, False)
@@ -1015,6 +1651,18 @@ def create(obj):  # noqa
     pbone.lock_scale = (False, False, False)
     pbone.rotation_mode = 'QUATERNION'
     assign_bone_collections(pbone, 'Fingers')
+    # custom properties
+    rna_idprop_ui_create(
+        pbone,
+        'wiggle_enable',
+        default=0,
+        min=-2147483648,
+        max=2147483647,
+        soft_min=-2147483648,
+        soft_max=2147483647,
+        subtype='NONE',
+        step=1,
+    )
 
     bpy.ops.object.mode_set(mode='EDIT')
     for bone in arm.edit_bones:
